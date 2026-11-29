@@ -44,6 +44,7 @@ The following list is (or at least aims to be) alphabetised.
 **𝕭𝖑𝖔𝖔𝖒 & 𝕲𝖑𝖔𝖔𝖒 (Album):**
 
 * [Another Perspective](https://www.youtube.com/watch?v=oVIZ1Rakf5Y)
+* [AVibe](https://www.youtube.com/watch?v=E9hGmDmzGjU&t=5788s) (¡Corre!, Guilty) [Russian]
 * [Tiz Reacts](https://www.youtube.com/watch?v=BOTvBqp4ktQ)
 
 **REQUIEM (dingo Music):**
@@ -60,7 +61,7 @@ The following list is (or at least aims to be) alphabetised.
 
 * **REQUIEM (MV):** 29 reactions
 * **REQUIEM (MV) & 𝕭𝖑𝖔𝖔𝖒 & 𝕲𝖑𝖔𝖔𝖒 (Album):** 4 reactions
-* **𝕭𝖑𝖔𝖔𝖒 & 𝕲𝖑𝖔𝖔𝖒 (Album):** 2 reactions
+* **𝕭𝖑𝖔𝖔𝖒 & 𝕲𝖑𝖔𝖔𝖒 (Album):** 3 reactions
 * **REQUIEM (dingo Music):** 2 reactions
 * **Green (Special Video):** 2 reactions
 * **𝕭𝖑𝖔𝖔𝖒 & 𝕲𝖑𝖔𝖔𝖒 (Album Review):** 0 reviews
@@ -70,4 +71,4 @@ The following list is (or at least aims to be) alphabetised.
 * **English:** 36
 * **Indonesian:** 1
 * **Portuguese:** 1
-* **Russian:** 1
+* **Russian:** 2
