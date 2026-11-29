@@ -3,6 +3,8 @@
 These pages aim to document the South Korean rock band ChRocktikal (Kr: 크록티칼), also abbreviated CRTK,
 in a way that's outside the scope of other forums, though links to those forums will of course be provided here.
 
+Check here for a date-by-date [history](History.md) in calendar form.
+
 
 ## Background Story
 
@@ -12,7 +14,7 @@ The main vocalist of the K-pop band Dreamcatcher [(Official YouTube Page)](https
 started her music career as the lead singer in a high school rockband,
 and has many times expressed that she's always dreamed of being in a rockband again.
 
-When it was annouced in March 2025 that [Dreamcatcher would go on hiatus](https://www.soompi.com/article/1728939wpp/3-dreamcatcher-members-to-part-ways-with-agency-continue-group-activities),
+When it was annoucend in March 2025 that [Dreamcatcher would go on hiatus](https://www.soompi.com/article/1728939wpp/3-dreamcatcher-members-to-part-ways-with-agency-continue-group-activities),
 the announcement also mentioned that JiU, SuA, and Yoohyeon would form a Dreamcatcher subunit,
 while Siyeon would pursue band activities.
 
