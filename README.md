@@ -20,7 +20,7 @@ While the Dreamcatcher subunit UAU was made public shortly after the hiatus was 
 there was a long radio silence from Siyeon regarding the project (apart from a live stream
 where she explained that the Dreamcatcher Company project The Ssyndrome was *not* her band).
 
-In until a [blurry photo on Instagram](https://www.instagram.com/p/DMxUyRoSx5Z)
+A [blurry photo on Instagram](https://www.instagram.com/p/DMxUyRoSx5Z)
 appeared from an account named [crcktkl](https://www.instagram.com/crcktkl) on the 21st of July 2025,
 that later turned out to be the unofficial ChRocktikal Instagram account.
 This photo was the first published photo of all four band members
