@@ -15,7 +15,6 @@
 | Date:      | Event:                                           | Venue:                                                                                                 | Location:                  |
 | ---------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | -------------------------- |
 | 2026-01-15 | **Official Debut**                               |                                                                                                        |                            |
-| 2026-01-15 | **Official Debut**                               |                                                                                                        |                            |
 | 2026-01-15 | **First Album: We Break, You Awake!**            | [We Break, You Awake](https://www.youtube.com/playlist?list=OLAK5uy_mjHCR565-RB4jjhCreNbFAxEVQePXAFYw) |                            |
 | 2026-01-15 | **PEACE MV**                                     | [PEACE](https://www.youtube.com/watch?v=lT7DAm9raUE)                                                   |                            |
 | 2026-01-28 | The Club Live                                    | Club FF                                                                                                | Seoul, South Korea         |
@@ -63,7 +62,7 @@
 | 2026-09-18 | CRTK: The Beginning                              | Alhambra                                                                                               | Paris, France              |
 | 2026-09-21 | CRTK: The Beginning                              | Roxy                                                                                                   | Prague, Czech Republic     |
 | 2026-09-23 | CRTK: The Beginning                              | Palladium                                                                                              | Warsaw, Poland             |
-| 2026-11-13 | **Green (Special Video)**                        | [Green (Special Video)](https://www.youtube.com/watch?v=oLDOi5fi-pY)                                   |                            |
+| 2026-11-13 | **Green (Special Video)**                        | [Green](https://www.youtube.com/watch?v=oLDOi5fi-pY)                                                   |                            |
 | 2026-11-20 | Official Website: chrocktikal.com                | [chrocktikal.com](https://chrocktikal.com)                                                             |                            |
 | 2026-11-26 | **Second Digital Single: O**                     | [O](https://www.youtube.com/watch?v=oGt-8rwexOk)                                                       |                            |
 | 2026-12-06 | *[Upcoming] CRTK: The Beginning*                 | Rolling Hall                                                                                           | Seoul, South Korea         |
