@@ -118,7 +118,7 @@ The following list is (or at least aims to be) alphabetised.
 * [TJK](https://www.youtube.com/watch?v=UiWuwO2f3Ys)
 * [tkdotoomuch](https://www.youtube.com/watch?v=FB0TpRt34vA)
 * [TkTalksKpop](https://www.youtube.com/watch?v=Yk3X8NKjKgY)
-* [Underground Hustling](https://www.youtube.com/watch?v=GvRO0wwipRM)
+* [Underground Hustlin'](https://www.youtube.com/watch?v=GvRO0wwipRM)
 * [V3actions](https://www.youtube.com/watch?v=e3Ctx_d3ddg)
 * [Vault of Art](https://www.youtube.com/watch?v=LMu9CRjX5CA)
 * [Victuriana](https://www.youtube.com/watch?v=5AWKFbvMSCU) \[Portuguese\]
