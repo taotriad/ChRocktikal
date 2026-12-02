@@ -11,15 +11,17 @@ The following list is (or at least aims to be) alphabetised.
 * [Metalalter TV](https://www.youtube.com/watch?v=lOZysmrRo4A) \[German\]
 * [NAR_by_Marek](https://www.youtube.com/watch?v=x6Fz5r7lvwo)
 * [Soshiworld0805](https://www.youtube.com/watch?v=HJDhNQ0TPc0)
+* [The EagleFan](https://www.youtube.com/watch?v=mrOAQ7v8nOQ)
 * [Tiz Reacts](https://www.youtube.com/watch?v=9lJz0FVr7UU)
+* [withLaura](https://www.youtube.com/watch?v=ZBJnddiIAHU)
 
 **Totals:**
 
-* **O (MV):** 8 reactions
+* **O (MV):** 10 reactions
 * **O (Digital Single Review):** 0 reviews
 
 **Languages:**
 
-* **English:** 6
+* **English:** 8
 * **German:** 1
 * **Portuguese:** 1
