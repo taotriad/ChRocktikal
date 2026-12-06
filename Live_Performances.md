@@ -16,7 +16,7 @@
 ### \[CRTK: The Beginning\] in South Korea
 
 * Seoul, South Korea (Rolling Hall, 2026-03-28)
-* [Upcoming] Seoul, South Korea (Rolling Hall, 2026-12-06)
+* Seoul, South Korea (Rolling Hall, 2026-12-06)
 
 ### \[CRTK: The Beginning\] in North America and Brazil
 
