@@ -5,6 +5,7 @@
 * The Club Live (Club FF, 2026-01-28)
 * The Club Live (Club FF, 2026-02-04)
 * Welcome to the Show (Club FF, 2026-08-21)
+* One Loud New Year (KT&G Sangsang Madang arts complex, 2027-01-02)
 
 ## Festivals
 

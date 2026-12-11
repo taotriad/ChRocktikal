@@ -11,6 +11,7 @@ The following list is (or at least aims to be) alphabetised.
 * [Kpops Do Moreno](https://www.youtube.com/watch?v=stCGkOrQ4zs) \[Portuguese\]
 * [MambaSé](https://www.youtube.com/watch?v=0at7rFzC4KY)
 * [Metalalter TV](https://www.youtube.com/watch?v=lOZysmrRo4A) \[German\]
+* [Mighty_Avenger: The Multitasker](https://www.youtube.com/watch?v=s5pRNPgz7Gs)
 * [NAR_by_Marek](https://www.youtube.com/watch?v=x6Fz5r7lvwo)
 * [Soshiworld0805](https://www.youtube.com/watch?v=HJDhNQ0TPc0)
 * [The EagleFan](https://www.youtube.com/watch?v=mrOAQ7v8nOQ)
@@ -19,11 +20,11 @@ The following list is (or at least aims to be) alphabetised.
 
 **Totals:**
 
-* **O (MV):** 12 reactions
+* **O (MV):** 13 reactions
 * **O (Digital Single Review):** 0 reviews
 
 **Languages:**
 
-* **English:** 10
+* **English:** 11
 * **German:** 1
 * **Portuguese:** 1
