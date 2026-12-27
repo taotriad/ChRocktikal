@@ -4,7 +4,7 @@ The following list is (or at least aims to be) alphabetised.
 
 **O (MV):**
 
-* [7ClockWord](https://www.youtube.com/watch?v=dHNlwdAk35g) \[Indonesian\] **debuts 24th of December**
+* [7ClockWord](https://www.youtube.com/watch?v=dHNlwdAk35g) \[Indonesian\]
 * [Another Perspective](https://www.youtube.com/watch?v=s5Dqc1lYzfQ)
 * [Erika Justine](https://www.youtube.com/watch?v=VGVKWyjoFIc)
 * [Fair Shake Reviews](https://www.youtube.com/watch?v=HWeX8DPu4LY)

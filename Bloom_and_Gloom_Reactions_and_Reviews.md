@@ -11,6 +11,7 @@ The following list is (or at least aims to be) alphabetised.
 * [ExoticBankai](https://www.youtube.com/watch?v=XpnLqRlca0M)
 * [Fair Shake Reviews](https://www.youtube.com/watch?v=_lcflqZyKtU)
 * [ItsJustByron](https://www.youtube.com/watch?v=ImkZjzuJZ18)
+* [Jay S1xx](https://www.youtube.com/watch?v=FUodfqiievY)
 * [Kaia: The Safe Café](https://www.youtube.com/watch?v=BKTGuRCcyvI)
 * [Kess and Han Reacts](https://www.youtube.com/watch?v=wSw-zU4bh_w&t=450s)
 * [Kpops Do Moreno](https://www.youtube.com/watch?v=ZvjVJS8_kyg) [Portuguese]
@@ -59,7 +60,7 @@ The following list is (or at least aims to be) alphabetised.
 
 **Totals:**
 
-* **REQUIEM (MV):** 29 reactions
+* **REQUIEM (MV):** 30 reactions
 * **REQUIEM (MV) & 𝕭𝖑𝖔𝖔𝖒 & 𝕲𝖑𝖔𝖔𝖒 (Album):** 4 reactions
 * **𝕭𝖑𝖔𝖔𝖒 & 𝕲𝖑𝖔𝖔𝖒 (Album):** 3 reactions
 * **REQUIEM (dingo Music):** 2 reactions
@@ -68,7 +69,7 @@ The following list is (or at least aims to be) alphabetised.
 
 **Languages:**
 
-* **English:** 36
+* **English:** 37
 * **Indonesian:** 1
 * **Portuguese:** 1
 * **Russian:** 2

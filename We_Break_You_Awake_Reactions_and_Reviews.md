@@ -95,6 +95,7 @@ The following list is (or at least aims to be) alphabetised.
 * [Rogue Reacts](https://www.youtube.com/watch?v=C91pX_tjTK0)
 * [SAMIR DZ REACTION](https://www.youtube.com/watch?v=DqbpYPYq4zA)
 * [Seatin Reacts](https://www.youtube.com/watch?v=_3zWzjVX3ac)
+* [Shaggy D](https://www.youtube.com/watch?v=p_gxOk2rzpE)
 * [Shep Talk](https://www.youtube.com/watch?v=iFvBJwM8NkM)
 * [She's Inside Us](https://www.youtube.com/watch?v=_56AfDNOzsE)
 * [Shinta Edista](https://www.youtube.com/watch?v=S3dhkMtMpb4) \[Indonesian\]
@@ -156,6 +157,7 @@ The following list is (or at least aims to be) alphabetised.
 * [PoetManReacts](https://www.youtube.com/watch?v=FKsSXyNoyN0) (Free!)
 * [PoetManReacts](https://www.youtube.com/watch?v=5vN_yjS6XV0) (Memory Box)
 * [RAM REACTS](https://www.youtube.com/watch?v=JVXZ5Y6VZyo)
+* [Shaggy D](https://www.youtube.com/watch?v=wCjk9nLn1Ak) (Victor)
 * [She's Inside Us](https://www.youtube.com/watch?v=_56AfDNOzsE) \[Indonesian\] (KALish)
 * [Shinta Edista](https://www.youtube.com/watch?v=jAR7afIf6OE) \[Indonesian\]
 * [Soarin' & Scratchin'](https://www.youtube.com/watch?v=MYNfyGprZDQ) (Iris)
@@ -210,15 +212,15 @@ The following list is (or at least aims to be) alphabetised.
 
 **Totals:**
 
-* **PEACE (MV):** 123 reactions
+* **PEACE (MV):** 124 reactions
 * **PEACE (MV) & We Break, You Awake (Album):** 10 reactions
-* **We Break, You Awake (Album):** 41 reactions
+* **We Break, You Awake (Album):** 42 reactions
 * **KALish (PB Live):** 13 reactions
 * **We Break, You Awake (Album Review):** 4 reviews
 
 **Languages:**
 
-* **English:** 160
+* **English:** 162
 * **French:** 1
 * **German:** 1
 * **Indonesian:** 4

@@ -66,10 +66,10 @@
 | 2026-11-20 | Official Website: chrocktikal.com                | [chrocktikal.com](https://chrocktikal.com)                                                             |                            |
 | 2026-11-26 | **Second Digital Single: O**                     | [O](https://www.youtube.com/watch?v=oGt-8rwexOk)                                                       |                            |
 | 2026-12-06 | CRTK: The Beginning                              | Rolling Hall                                                                                           | Seoul, South Korea         |
-| 2026-12-19 | *UPCOMING:* Bloom & Gloom Meet & Call Event      | ???                                                                                                    | Seoul, Sotuh Korea         |
+| 2026-12-19 | Bloom & Gloom Meet & Call Event                  | ???                                                                                                    | Seoul, South Korea         |
 
-## 2026
+## 2027
 
 | Date:      | Event:                                           | Venue:                                                                                                 | Location:                  |
 | ---------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | -------------------------- |
-| 2027-01-02 | *UPCOMING:* One Loud New Year                    | KT&G Sangsang Madang arts complex                                                                      | Seoul, Sotuh Korea         |
+| 2027-01-02 | *UPCOMING:* One Loud New Year                    | KT&G Sangsang Madang arts complex                                                                      | Seoul, South Korea         |
